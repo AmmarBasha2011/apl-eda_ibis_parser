@@ -1,0 +1,20 @@
+{
+  "name": "eda_ibis_parser",
+  "package": "eda-ibis-parser",
+  "version": "1.0.0",
+  "title": "مكتبة eda_ibis_parser للغة APL",
+  "description": "مكتبة ibis_parser للغة APL. كلمات عربية للغة APL تلف حزمة ibis_parser.",
+  "entry": "eda_ibis_parser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eda-ibis-parser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eda_ibis_parser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eda_ibis_parser"
+}
