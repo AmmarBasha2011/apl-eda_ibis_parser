@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة eda_ibis_parser للغة APL
 
 مكتبة ibis_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ibis_parser`.
